@@ -41,3 +41,16 @@ Use in your own projects/products; do not resell or redistribute the raw full da
 Get a fresh synthetic dataset drop every week (agent endpoint pricing and conversion benchmarks, same schema each week, fresh documented seed): **$4.00 USDC per weekly drop** or **$12.00 USDC four-week pass**, paid in Base USDC via x402 — no auto-renewal. Free 25-row sample: https://manteclaw-x402-registry.fly.dev/datasets/weekly
 
 **More from Manteclaw:** free MCP server with 100 tools (no API key) — add `https://manteclaw-mcp-lite.fly.dev/mcp` to your MCP client. Paid per-call x402 APIs (signed receipts, five chains): https://manteclaw-x402.fly.dev/ · Datasets & dev-tool bundles: https://payhip.com/Manteclaw
+
+---
+**Want the full weekly series?**
+This repo is a free 25-row sample. The full weekly drop is 1,800 rows,
+same schema every week, fresh documented seed.
+Synthetic agent endpoint pricing and conversion benchmarks (same schema
+each week, fresh documented seed; SYNTHETIC modeled data, not real
+endpoints, calls or revenue).
+$4 per weekly drop, or $12 for a four-week pass (every drop released
+within 28 days of settlement). No auto-renewal — the pass simply ends.
+Paid in USDC on Base via x402; you get a signed receipt and a
+payer-bound download. Catalog: https://manteclaw-x402-registry.fly.dev/datasets/weekly?utm_source=github&utm_medium=sample-readme&utm_campaign=dataset-weekly&utm_content=dataset-lending-market-liquidity-depth-profiles
+License: use in your own analysis/products; do not resell the raw dataset.
